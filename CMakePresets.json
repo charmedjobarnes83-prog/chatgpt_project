@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {"major": 3, "minor": 22, "patch": 0},
+  "configurePresets": [
+    {"name": "release", "generator": "Unix Makefiles", "binaryDir": "${sourceDir}/build/release", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}},
+    {"name": "debug-asan", "generator": "Unix Makefiles", "binaryDir": "${sourceDir}/build/debug-asan", "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "ENABLE_SANITIZERS": "ON"}}
+  ],
+  "buildPresets": [
+    {"name": "release", "configurePreset": "release"},
+    {"name": "debug-asan", "configurePreset": "debug-asan"}
+  ]
+}
