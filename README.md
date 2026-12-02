@@ -54,6 +54,10 @@ cmake --build build/debug-asan
 
 ## 接下来读写代码的顺序
 
+M0 运行正常后，当前小任务见 [M1-01：验证 ORT 环境](docs/M1-01-ORT.md)。先创建环境并打印库版本，再加载公开模型。
+
+当前已推进到 [M1-02：加载公开模型并查看输入输出](docs/M1-02-model-info.md)，Agent 已验证，接下来由本人运行并学习。
+
 1. 读 `src/main.cpp`：参数检查 → VideoCapture → 循环 → VideoWriter → 计时。
 2. 先接单张图片的 ORT CPU 推理，验证预处理和检测框，再放进视频循环。
 3. 重复稳定后抽取 Detector，保留真正的顺序版本作为基线。
