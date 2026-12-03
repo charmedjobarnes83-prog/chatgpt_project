@@ -60,6 +60,8 @@ M0 运行正常后，当前小任务见 [M1-01：验证 ORT 环境](docs/M1-01-O
 
 2026-12-02 继续到 [M1-03：单图缩放与填充](docs/M1-03-image-prepare.md)：先保存可视化预览，尚未进行推理；最新停靠点见进度导航。
 
+2026-12-03 当前为 [M1-04：模型输入数据转换](docs/M1-04-input-tensor.md)：image_prepare新增RGB、float32与NCHW转换和信息打印，尚未调用ORT推理。
+
 1. 读 `src/main.cpp`：参数检查 → VideoCapture → 循环 → VideoWriter → 计时。
 2. 先接单张图片的 ORT CPU 推理，验证预处理和检测框，再放进视频循环。
 3. 重复稳定后抽取 Detector，保留真正的顺序版本作为基线。
