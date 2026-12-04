@@ -1,3 +1,4 @@
+//当前prepared图片不符合yolov8n.onnx模型的输入要求，所以新增此hpp文件，用于转换格式
 #pragma once
 #include <opencv2/core.hpp>
 #include <opencv2/imgproc.hpp>
